@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-<img width="824" height="1100" alt="WhatsApp Image 2026-12-04 at 8 33 39 PM" src="https://github.com/user-attachments/assets/cd9890f5-998c-4320-8048-a415b6ee0c02" />
+<img width="720" height="1280" alt="expppppppppp 6" src="https://github.com/user-attachments/assets/f43b4276-bb0e-48db-a8bd-951db4bafa09" />
+
 
 
 
@@ -115,7 +116,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-<img width="716" height="1100" alt="WhatsApp Image 2026-12-04 at 8 38 16 PM" src="https://github.com/user-attachments/assets/0d3af62a-4ad6-4267-b3c0-ab6f9ab6bb6f" />
+<img width="720" height="1280" alt="exppppppppppp 6 2" src="https://github.com/user-attachments/assets/009e4940-32ac-41fe-ba5c-204ae0ee1d84" />
+
 
 
 **Figure 4:** LVDT characteristics
